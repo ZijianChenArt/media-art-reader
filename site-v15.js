@@ -6,8 +6,8 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
   const two = n => String(n).padStart(2, '0');
-  const labels = { exhibition: '展览征集', residency: '驻留', prize: '奖项', conference: '学术会议' };
-  const enLabels = { exhibition: 'Exhibitions', residency: 'Residencies', prize: 'Prizes', conference: 'Conferences' };
+  const labels = { exhibition: '展览征集', residency: '驻留', prize: '奖项／资助', conference: '学术会议' };
+  const enLabels = { exhibition: 'Exhibitions', residency: 'Residencies', prize: 'Prizes / Grants', conference: 'Conferences' };
   const MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
   let data = null;
 
@@ -36,25 +36,72 @@
     return Math.ceil((t - Date.now()) / 86400000);
   };
   const dateHtml = item => esc(fmtDate(item)).replace('.', '<span class="date-dot">.</span>');
-  const isClosed = item => { const d = daysLeft(item); return d !== null && d < 0; };
+  const isClosed = item => {
+    if (item.status === 'closed') return true;
+    // A precise zoned deadline expires immediately, not after ceil(days) becomes -1.
+    // Date-only/unknown-zone records retain their existing calendar behavior.
+    const raw = item.deadline_at || '';
+    if (/T.*(?:Z|[+-]\d{2}:?\d{2})$/i.test(raw)) {
+      const t = Date.parse(raw);
+      if (Number.isFinite(t)) return Date.now() >= t;
+    }
+    const d = daysLeft(item); return d !== null && d < 0;
+  };
+  // Hide old calls from the website, never delete their historical source records.
+  const retentionDays = 15;
+  const deadlineUpperBound = item => {
+    const raw = String(item.deadline_at || item.deadline_date || '');
+    if (/T.*(?:Z|[+-]\d{2}:?\d{2})$/i.test(raw)) {
+      const instant = Date.parse(raw);
+      return Number.isFinite(instant) ? instant : null;
+    }
+    // No official time/zone: retain through the end of this date in UTC−12,
+    // the latest civil-day boundary. This is only a conservative display rule.
+    const day = raw.match(/^(\d{4})-(\d{2})-(\d{2})(?:$|T)/);
+    if (!day) return null;
+    const date = `${day[1]}-${day[2]}-${day[3]}`;
+    const midnight = Date.parse(date + 'T00:00:00Z');
+    if (!Number.isFinite(midnight) || new Date(midnight).toISOString().slice(0, 10) !== date) return null;
+    return midnight + 36 * 3600000 - 1;
+  };
+  const isPastRetention = item => {
+    // Tracking a future/unannounced edition must not age out on an older date.
+    if (['upcoming', 'unannounced', 'not_announced', 'not_open', 'tracking', 'watchlist', 'tba'].includes(item.status)) return false;
+    const deadline = deadlineUpperBound(item);
+    return deadline !== null && Date.now() > deadline + retentionDays * 86400000;
+  };
+  const visibleCalls = () => (data.open_calls || []).filter(item => !isPastRetention(item));
+  const recentlyArchived = () => (data.open_calls || []).filter(item => isPastRetention(item) && isClosed(item));
   const daysText = item => {
+    if (isClosed(item)) return 'CLOSED';
     const d = daysLeft(item);
     if (d === null) return 'DATE TBA';
     if (d < 0) return 'CLOSED';
     if (d === 0) return 'TODAY';
     return 'T−' + d + ' DAYS';
   };
-  const tnOf = item => { const d = daysLeft(item); return d === null ? 'TBA' : d < 0 ? 'CLOSED' : d === 0 ? 'TODAY' : 'T−' + d; };
+  const tnOf = item => { if (isClosed(item)) return 'CLOSED'; const d = daysLeft(item); return d === null ? 'TBA' : d < 0 ? 'CLOSED' : d === 0 ? 'TODAY' : 'T−' + d; };
   const titleParts = t => String(t || '').split('/').map(x => x.trim()).filter(Boolean);
   const place = item => String(item.location || '').split(/[；;·，,。]/)[0].trim().slice(0, 22);
   const firstSentence = s => String(s || '').split(/[；。]/)[0].trim();
-  const sorted = () => (data.open_calls || []).slice().sort((a, b) => {
+  const sorted = () => visibleCalls().slice().sort((a, b) => {
     const ca = isClosed(a), cb = isClosed(b);
     if (ca !== cb) return ca ? 1 : -1;
     return Date.parse(a.deadline_at) - Date.parse(b.deadline_at);
   });
 
-  function syncRail(route) {document.body.dataset.route=route;}
+  function syncRail(route) {
+    document.body.dataset.route=route;
+    const rail = $('[data-radar-data-url]');
+    if (!rail) return;
+    const calls = visibleCalls();
+    $$('[data-opportunity-count], [data-radar-count]', rail).forEach(node => {
+      const category = node.dataset.opportunityCount || node.dataset.radarCount;
+      const n = category === 'all' ? calls.length : calls.filter(call => call.category === category).length;
+      node.textContent = two(n);
+      node.closest('.radar-nav')?.classList.toggle('is-empty', category !== 'all' && n === 0);
+    });
+  }
   function fitBrand() {}
   // ---------- 标题的光学左对齐 ----------
   // 每个字形的左侧留白不同（英文斜体的 I 往左出头 3px，W 往右缩 5px），行首的字要按真实墨迹补回，
@@ -170,7 +217,10 @@
       ['时间', 'WHEN', item.program_dates || item.project_when, ''],
       ['交通 · 住宿', 'TRAVEL / STAY', travel, ''],
       ['申请费', 'FEE', item.application_fee, ''],
-      ['资格 · 适合', 'ELIGIBILITY / FIT', fit, 'wide']
+      ['作品运输', 'ARTWORK SHIPPING', item.artwork_shipping, 'wide'],
+      ['遴选机制', 'SELECTION', item.selection_panel, 'wide'],
+      ['资格 · 适合', 'ELIGIBILITY / FIT', fit, 'wide'],
+      ['申请材料', 'APPLICATION', item.application_requirements, 'wide']
     ].filter(g => g[2]);
     const ver = (item.verified_at || '').slice(0, 10);
     return `<div class="facts" id="facts-${esc(item.id)}" hidden>
@@ -214,7 +264,7 @@
 
   // 手机：机会细项（全部 / 展览 / 驻留 / 奖项 / 会议）放在标题下面，一眼看得全，不用横向滑动
   function mobileFilters(active) {
-    const calls = data.open_calls || [];
+    const calls = visibleCalls();
     const items = [['all', '全部'], ...Object.keys(labels).map(k => [k, labels[k]])];
     return `<div class="mobile-filters" role="group" aria-label="机会分类">${items.map(([k, t]) => {
       const n = k === 'all' ? calls.length : calls.filter(c => c.category === k).length;
@@ -224,9 +274,11 @@
 
   function opportunitiesView(filter) {
     const calls = sorted();
-    const shown = filter === 'all' ? calls : calls.filter(x => x.category === filter);
-    const label = filter === 'all' ? '全部机会' : (labels[filter] || filter);
-    const en = filter === 'all' ? 'All calls' : (enLabels[filter] || '');
+    const shown = calls.filter(x => x.category === (filter === 'all' ? 'exhibition' : filter));
+    const secondary = filter === 'all' ? calls.filter(x => x.category !== 'exhibition') : [];
+    const archived = filter === 'all' ? recentlyArchived() : [];
+    const label = filter === 'all' ? '重点展览与展映' : (labels[filter] || filter);
+    const en = filter === 'all' ? 'Exhibitions & screenings' : (enLabels[filter] || '');
     const rows = shown.length ? shown.map(renderRow).join('') : `<div class="empty">本期暂无${esc(label)}。</div>`;
     return `<section class="view">
       <header class="page-head">
@@ -235,12 +287,14 @@
       </header>
       <div class="sec-h mobile-opp-heading"><h2>${esc(label)}</h2><em>${esc(en)}</em><span class="sec-n">${two(shown.length)}</span></div>
       ${mobileFilters(filter)}
-      ${radarHtml(calls, filter)}
+      ${radarHtml(shown, filter)}
       <section class="sec opportunity-list">
         <div class="sec-h"><h2>${esc(label)}</h2><em>${esc(en)}</em><span class="sec-n">${two(shown.length)}</span><div class="sec-x"><button class="reset-filter ${filter !== 'all' ? 'show' : ''}" type="button">全部机会</button></div></div>
         <div class="ledger">${rows}</div>
       </section>
-      <p class="foot-note">按截止日期排列，摘要与推荐理由为编辑判断，不是官方排名。信息核验自各机构官方页面，投稿前请再次确认截止时区与条件。</p>
+      ${secondary.length ? `<section class="sec"><div class="sec-h"><h2>其他精选机会</h2><em>Selected opportunities</em><span class="sec-n">${two(secondary.length)}</span></div><div class="ledger">${secondary.map(renderRow).join('')}</div></section>` : ''}
+      ${archived.length ? `<section class="sec"><div class="sec-h"><h2>已截止</h2><em>Closed</em><span class="sec-n">${two(archived.length)}</span></div><div class="ledger">${archived.map(renderRow).join('')}</div></section>` : ''}
+      <p class="foot-note">按截止日期排列。截止超过 15 天的项目不计入机会列表。摘要与推荐理由为编辑判断，不是官方排名。信息核验自各机构官方页面，投稿前请再次确认截止时区与条件。</p>
     </section>`;
   }
 
