@@ -10069,5 +10069,159 @@
         "imageFit": "contain"
       }
     ]
+  },
+  {
+    "id": "martin-doerr-latent-entity-2025",
+    "title": "Latent Entity",
+    "artist": "Martin Dörr",
+    "year": "2025",
+    "medium": "参与式视听装置；睡眠追踪系统、游戏引擎实时模拟、投影和声音",
+    "description": "参与者在不同地方入睡，追踪数据改变一个游戏引擎中虚拟生命的形态与行为。展厅里，影像投在可供观众躺卧的 Sleep Station 上；当参与者醒来，虚拟形体也会消失。睡眠本来是暂时从生产中退出，在这里却成了维持另一个系统的材料。",
+    "exhibition": "Body without Narrator，saasfee*pavillon，法兰克福，2025 年 2 月 28 日至 3 月 30 日",
+    "award": "",
+    "notes": "此条仅收录 2025 年展览中的 Latent Entity；Sleep Station 是同展配套空间装置，项目整体持续发展。",
+    "tags": [
+      "睡眠",
+      "实时模拟",
+      "数据",
+      "游戏引擎"
+    ],
+    "group": "装置",
+    "work": "https://martindoerr.de/bodywithoutnarrator/",
+    "exhibitionurl": "https://www.hfg-offenbach.de/en/calendar/martin-doerr-body-without-narrator",
+    "awardurl": "",
+    "image": "assets/daily-20261208-martin-doerr-latent-entity-2025.jpg",
+    "imageNote": "艺术家 PDF 第 11 页原图：实时模拟投在 Sleep Station 上。",
+    "credit": "展览文档总署名：Fenja Cambeis、Johannes Lenzgeiger",
+    "imageSource": "https://martindoerr.de/wp-content/uploads/2025/04/Body-without-Narrator_Martin-Doerr_PDF-Overview.pdf",
+    "rights": "图像版权归艺术家、摄影者及原始权利人；保留出处及署名，未标注开放转载许可。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Latent Entity",
+      "Martin Dörr",
+      "Martin Doerr"
+    ],
+    "verificationSources": [
+      "https://martindoerr.de/bodywithoutnarrator/",
+      "https://www.hfg-offenbach.de/en/calendar/martin-doerr-body-without-narrator",
+      "https://martindoerr.de/wp-content/uploads/2025/04/Body-without-Narrator_Martin-Doerr_PDF-Overview.pdf#page=11"
+    ],
+    "number": 232,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261208-martin-doerr-latent-entity-2025-second.jpg",
+        "imageNote": "同一展览的独立侧面照片；可见投影面、支架及空间。",
+        "credit": "展览文档总署名：Fenja Cambeis、Johannes Lenzgeiger",
+        "imageSource": "https://martindoerr.de/wp-content/uploads/2025/04/Body-without-Narrator_Martin-Doerr_PDF-Overview.pdf",
+        "rights": "图像版权归艺术家、摄影者及原始权利人；保留出处及署名，未标注开放转载许可。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "aileen-ng-machine-dreaming-2025",
+    "title": "Machine Dreaming",
+    "artist": "Aileen Ng",
+    "year": "2025",
+    "medium": "互动生成影像和声音装置；实时视频、运动输入和生成式视觉",
+    "description": "观众先在画面中看到自己。随着动作变慢，系统逐步把身体的轮廓改写成伸展的植物形态，声场也随之改变。画面越不像初始镜像，观众越需要放慢动作才能看清系统如何理解自己的形体。",
+    "exhibition": "SIGGRAPH Asia 2025 Art Gallery，香港，2025",
+    "award": "",
+    "notes": "照片使用机构作品页；不将所有照片标为香港现场。展览论文 doi:10.1145/3757368.3765553。",
+    "tags": [
+      "互动装置",
+      "实时视频",
+      "生成式 AI",
+      "身体感知"
+    ],
+    "group": "装置",
+    "work": "https://sensilab.monash.edu/research/machine-dreaming/",
+    "exhibitionurl": "https://sa2025.conference-schedule.org/presentation/?id=artg_241&sess=sess179",
+    "awardurl": "",
+    "image": "assets/daily-20261208-aileen-ng-machine-dreaming-2025.jpg",
+    "imageNote": "官方项目页记录：观众举手，生成影像覆盖屏幕。",
+    "credit": "来源：Monash University SensiLab，单张摄影未注明",
+    "imageSource": "https://sensilab.monash.edu/research/machine-dreaming/",
+    "rights": "图像版权归艺术家、摄影者及原始权利人；保留出处及署名，未标注开放转载许可。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Machine Dreaming",
+      "Aileen Ng"
+    ],
+    "verificationSources": [
+      "https://sensilab.monash.edu/research/machine-dreaming/",
+      "https://sa2025.conference-schedule.org/presentation/?id=artg_241&sess=sess179",
+      "https://doi.org/10.1145/3757368.3765553"
+    ],
+    "number": 233,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261208-aileen-ng-machine-dreaming-2025-second.jpg",
+        "imageNote": "独立现场视角，观众与放大的生成形态同框。",
+        "credit": "来源：Monash University SensiLab，单张摄影未注明",
+        "imageSource": "https://sensilab.monash.edu/research/machine-dreaming/",
+        "rights": "图像版权归艺术家、摄影者及原始权利人；保留出处及署名，未标注开放转载许可。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "carsten-hoeller-two-roaming-beds-grey-2015",
+    "title": "Two Roaming Beds (Grey)",
+    "artist": "Carsten Höller",
+    "year": "2015",
+    "medium": "动态雕塑与参与式装置；双床、钢、电机、自动导航、橡胶轮胎、床垫和绘图笔",
+    "description": "两张床以自身的速度在展厅里缓缓移动，不需要等观众发出指令。夜间有人躺上去时，床在地上画出它们经过的位置。次日能看到这段睡眠在空间里留下的线，但线记录的是床的路线，并不是睡眠者的身体数据。",
+    "exhibition": "Carsten Höller: Two，UCCA 尤伦斯当代艺术中心，北京，2026 年 7 月 14 日至 2027 年 1 月 31 日",
+    "award": "",
+    "notes": "2015 是作品年份；北京展览是 2026 年场馆版本。记录地面路径的是夜间参与时启用的绘图机制。",
+    "tags": [
+      "机械装置",
+      "睡眠",
+      "移动轨迹",
+      "参与式艺术"
+    ],
+    "group": "装置",
+    "work": "https://ucca.org.cn/en/exhibition/carsten-holler/",
+    "exhibitionurl": "https://ucca.org.cn/en/exhibition/carsten-holler/",
+    "awardurl": "",
+    "image": "assets/daily-20261208-carsten-hoeller-two-roaming-beds-grey-2015.jpg",
+    "imageNote": "UCCA 正式作品图。",
+    "credit": "摄影：Sun Shi；来源：UCCA",
+    "imageSource": "https://ucca.org.cn/en/exhibition/carsten-holler/",
+    "rights": "图像版权归艺术家、摄影者及原始权利人；保留出处及署名，未标注开放转载许可。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Two Roaming Beds (Grey)",
+      "Carsten Höller",
+      "Carsten Holler",
+      "Carsten Hoeller"
+    ],
+    "verificationSources": [
+      "https://ucca.org.cn/en/exhibition/carsten-holler/"
+    ],
+    "number": 234,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261208-carsten-hoeller-two-roaming-beds-grey-2015-second.jpg",
+        "imageNote": "UCCA 同一展览中另一角度的现场照。",
+        "credit": "来源：UCCA 展览现场图册，单张署名未注明",
+        "imageSource": "https://ucca.org.cn/en/exhibition/carsten-holler/",
+        "rights": "图像版权归艺术家、摄影者及原始权利人；保留出处及署名，未标注开放转载许可。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
   }
 ]
