@@ -10223,5 +10223,200 @@
         "imageFit": "contain"
       }
     ]
+  },
+  {
+    "id": "huniti-goldox-mangrove-intelligence-2026",
+    "title": "Mangrove Intelligence",
+    "artist": "HUNITI GOLDOX",
+    "year": "2026",
+    "medium": "单频道影像（12 分钟）、天然染色织物、金属、圆形反光桌、空间声音",
+    "description": "根系和潮汐出现在一块悬置的横屏上，由下方圆桌映照。悬挂织物印着艺术家与聊天机器人讨论爱、欲望和关系时产生的问题；织物逐渐吸入姜黄染液，字迹也随之淡去。算法给出的语言在这里不再固定，而是交给吸水的材料和缓慢变化的时间。",
+    "exhibition": "Melted for Love，Sonic Acts Biennial 2026，Arti et Amicitiae，阿姆斯特丹，2026 年 2 月 8 日至 3 月 29 日",
+    "award": "",
+    "notes": "Sonic Acts 委托，ifa 支持，Sharjah Art Foundation 驻留与工作室项目支持制作。不是一项使用实时 AI 驱动画面的互动装置。",
+    "tags": [
+      "空间声音",
+      "影像装置",
+      "织物",
+      "生态",
+      "生成式 AI"
+    ],
+    "group": "装置",
+    "work": "https://2026.sonicacts.com/biennial/biennial-2026/programme/mangrove-intelligence/",
+    "exhibitionurl": "https://2026.sonicacts.com/biennial/biennial-2026/programme/exhibition-arti-et-amicitiae/",
+    "awardurl": "",
+    "image": "assets/daily-20261209-huniti-goldox-mangrove-intelligence-2026.jpg",
+    "imageNote": "Arti et Amicitiae 全景，可见悬挂屏幕、织物与观众休息区域。",
+    "credit": "摄影：Pieter Kers；来源：Sonic Acts",
+    "imageSource": "https://2026.sonicacts.com/biennial/biennial-2026/programme/mangrove-intelligence/",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Mangrove Intelligence",
+      "HUNITI GOLDOX",
+      "HUNITI GOLDOX"
+    ],
+    "verificationSources": [
+      "https://2026.sonicacts.com/biennial/biennial-2026/programme/mangrove-intelligence/",
+      "https://2026.sonicacts.com/biennial/biennial-2026/programme/exhibition-arti-et-amicitiae/",
+      "https://www.flickr.com/photos/sonicacts/55104469554"
+    ],
+    "number": 235,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261209-huniti-goldox-mangrove-intelligence-2026-second.jpg",
+        "imageNote": "同场馆独立现场细节，主办方标明为该作品的一部分。",
+        "credit": "摄影：Pieter Kers / Beeld.nu；来源：Sonic Acts 现场相册",
+        "imageSource": "https://www.flickr.com/photos/sonicacts/55104469554",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "alina-schmuch-underpasses-2025",
+    "title": "Underpasses",
+    "artist": "Alina Schmuch",
+    "year": "2025",
+    "medium": "单频道影像装置（首版 22 分 57 秒）",
+    "description": "在维尔纽斯，屏幕被架到内里斯河岸，片中的地下水、排水管与浴场影像和屏幕后方的真实河流相遇。作品用水的流动把看似无关的场景连起来，也把通常藏在脚下的城市设施带回视野。",
+    "exhibition": "Rupert，维尔纽斯，2025 年；后续策展版本见 Sonic Acts Biennial 2026，W139，阿姆斯特丹",
+    "award": "",
+    "notes": "此条目以 Rupert 标为 2025 年的河岸首版为起点；W139 后续展陈包括 2026 年单频道影像 Dryness 及 2025 年档案材料，不把两次展陈或所有组件视为同一版。Sonic Acts 与 Rupert 联合委托。",
+    "tags": [
+      "影像装置",
+      "环境",
+      "基础设施",
+      "水"
+    ],
+    "group": "装置",
+    "work": "https://rupert.lt/alina-schmuch-underpasses/",
+    "exhibitionurl": "https://2026.sonicacts.com/biennial/biennial-2026/programme/underpasses/",
+    "awardurl": "",
+    "image": "assets/daily-20261209-alina-schmuch-underpasses-2025.jpg",
+    "imageNote": "2025 年 Rupert 河岸现场；屏幕与原地河流同框。",
+    "credit": "摄影：Andrej Vasilenko；Rupert 惠允，来源：Re-Imagine Europe",
+    "imageSource": "https://re-imagine-europe.eu/artworks/alina-schmuch-hydrogeologist/",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Underpasses",
+      "Alina Schmuch",
+      "Alina Schmuch"
+    ],
+    "verificationSources": [
+      "https://rupert.lt/alina-schmuch-underpasses/",
+      "https://2026.sonicacts.com/biennial/biennial-2026/programme/underpasses/",
+      "https://re-imagine-europe.eu/artworks/alina-schmuch-hydrogeologist/",
+      "https://sonicacts.com/news/biennial-2026-commissioned-works"
+    ],
+    "number": 236,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261209-alina-schmuch-underpasses-2025-second.jpg",
+        "imageNote": "阿姆斯特丹 W139 后续展陈；不是 Rupert 河岸首版的第二个角度。",
+        "credit": "摄影：Pieter Kers / Beeld.nu；来源：Sonic Acts，摄影版权保留",
+        "imageSource": "https://sonicacts.com/news/biennial-2026-commissioned-works",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "ligeti-zentrum-sound-bananas-2026",
+    "title": "Sound Bananas",
+    "artist": "ligeti zentrum；艺术指导：Quirin Nebas",
+    "year": "2026",
+    "medium": "互动声音雕塑；可摇摆的香蕉形座体、内置电子装置、声音",
+    "description": "几只黄色香蕉形座体散布在展场，坐上去或摇动它们，就能一起改变声音。弧形既是一眼能懂的造型，也规定了身体如何失衡、找回平衡；没有这段动作，作品便不会以同样的方式发声。",
+    "exhibition": "Ars Electronica Features Exhibition，Ars Electronica Festival 2026，林茨",
+    "award": "",
+    "notes": "2026 为已核实展出年份，首制时间未注明。项目监督 Robert Mores；艺术指导、开发、设计及统筹 Quirin Nebas，开发和设计 Kieran McAuliffe；另有 Mario Seibert、Gabriel Christoforidis 和 Montserrat Cuevas López 参与开发。",
+    "tags": [
+      "互动声音",
+      "身体平衡",
+      "参与式装置",
+      "声音雕塑"
+    ],
+    "group": "装置",
+    "work": "https://ars.electronica.art/negotiatinghumanity/en/view/sound-bananas-38038ddb450c81119265da26c0b37b56/",
+    "exhibitionurl": "https://ars.electronica.art/negotiatinghumanity/en/view/sound-bananas-38038ddb450c81119265da26c0b37b56/",
+    "awardurl": "",
+    "image": "assets/daily-20261209-ligeti-zentrum-sound-bananas-2026.jpg",
+    "imageNote": "参与者以身体重量压在可摇摆座体上，机构项目图未指定拍摄地点。",
+    "credit": "摄影：Quirin Nebas；来源：Ars Electronica",
+    "imageSource": "https://ars.electronica.art/negotiatinghumanity/en/view/sound-bananas-38038ddb450c81119265da26c0b37b56/",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Sound Bananas",
+      "ligeti zentrum；艺术指导：Quirin Nebas",
+      "ligeti zentrum"
+    ],
+    "verificationSources": [
+      "https://ars.electronica.art/negotiatinghumanity/en/view/sound-bananas-38038ddb450c81119265da26c0b37b56/"
+    ],
+    "number": 237,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261209-ligeti-zentrum-sound-bananas-2026-second.jpg",
+        "imageNote": "独立视角展示多件弧形座体在室内的布置。",
+        "credit": "摄影：Quirin Nebas；来源：Ars Electronica",
+        "imageSource": "https://ars.electronica.art/negotiatinghumanity/en/view/sound-bananas-38038ddb450c81119265da26c0b37b56/",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "chloe-delarue-tafaa-fertility-device-2022",
+    "title": "TAFAA – Fertility Device (Uncanny Valley)",
+    "artist": "Chloé Delarue",
+    "year": "2022",
+    "medium": "多媒体装置；铝、玻璃、乳胶、LCD 屏幕、同步影像",
+    "description": "三块竖置的同步屏幕里，一个接近真人大小的身体向观众走来。屏幕前的玻璃板上压着僵硬的乳胶面孔。一个身体在动，另一张脸却被彻底固定；它们叠在一起，让屏幕里的匿名身份也有了一层可以触及的物质外壳。",
+    "exhibition": "Pax Art Awards 2022 展览，HEK（House of Electronic Arts），巴塞尔",
+    "award": "",
+    "notes": "只收录 HEK 藏品目录明确记录的这一件，非 TAFAA 整个系列。馆藏编号 S0085；不据主题推定训练或使用了特定 AI 模型。只采用可核实指向同一件作品的馆方照片。",
+    "tags": [
+      "身体",
+      "影像装置",
+      "乳胶",
+      "虚拟身份"
+    ],
+    "group": "装置",
+    "work": "https://hek.ch/en/collection/artworks/tafaa-fertility-device-uncanny-valley/",
+    "exhibitionurl": "https://hek.ch/en/collection/artworks/tafaa-fertility-device-uncanny-valley/",
+    "awardurl": "",
+    "image": "assets/daily-20261209-chloe-delarue-tafaa-fertility-device-2022.jpg",
+    "imageNote": "HEK 标注为 Pax 2022 现场。保留馆方并排呈现的原始构图，未拆成多张。",
+    "credit": "摄影：Franz Wamhof；来源：HEK 藏品目录",
+    "imageSource": "https://hek.ch/en/collection/artworks/tafaa-fertility-device-uncanny-valley/",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "TAFAA – Fertility Device (Uncanny Valley)",
+      "Chloé Delarue",
+      "Chloé Delarue"
+    ],
+    "verificationSources": [
+      "https://hek.ch/en/collection/artworks/tafaa-fertility-device-uncanny-valley/"
+    ],
+    "number": 238,
+    "additionalImages": []
   }
 ]
