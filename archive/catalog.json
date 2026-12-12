@@ -10828,5 +10828,260 @@
         "imageFit": "contain"
       }
     ]
+  },
+  {
+    "id": "haneyl-choi-in-the-act-of-dying-2026",
+    "title": "In the Act of Dying",
+    "artist": "Haneyl Choi",
+    "year": "2026",
+    "medium": "动态雕塑：聚氨酯树脂、环氧腻子、不锈钢与铝的线材和管材、青铜丝、硅胶与软管、聚酯网纱、电动轨道",
+    "description": "一束由管线、网纱与深色圆片组成的细长形体沿地面轨道移动。看起来近似人体内部的构件既不组成完整的人形，也不像一台正在执行实用任务的机器。轨道给出精确的行进线路，悬挂的材料却随之晃动；两者的错位让身体不受意志支配的时刻有了可见的形状。",
+    "exhibition": "Haneyl Choi: Sleepwalking，Art Sonje Center，首尔（2026 年 10 月 27 日至 12 月 27 日）。",
+    "award": "",
+    "notes": "仅记录 2026 年的轨道版，不把同名静态雕塑或展览中其他机动身体合为同一件。照片的署名和材料表见精确作品图注。",
+    "tags": [
+      "动态装置",
+      "身体",
+      "材料",
+      "电动轨道"
+    ],
+    "group": "装置",
+    "work": "https://designarcus.com/haneyl-choi-sleepwalking/",
+    "exhibitionurl": "https://artsonje.org/en/exhibition/haneyl-choi-sleepwalking/",
+    "awardurl": "",
+    "image": "assets/daily-20261212-haneyl-choi-in-the-act-of-dying-2026.jpg",
+    "imageNote": "Art Sonje Center 现场，单件轨道作品的全身与地面轨道。",
+    "credit": "Seowon Nam / Art Sonje Center",
+    "imageSource": "https://designarcus.com/haneyl-choi-sleepwalking/",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "In the Act of Dying",
+      "Haneyl Choi",
+      "Haneyl Choi"
+    ],
+    "verificationSources": [
+      "https://designarcus.com/haneyl-choi-sleepwalking/",
+      "https://artsonje.org/en/exhibition/haneyl-choi-sleepwalking/"
+    ],
+    "number": 247,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261212-haneyl-choi-in-the-act-of-dying-2026-second.jpg",
+        "imageNote": "同一件作品的近景，前景可见管线、网纱与圆片。",
+        "credit": "Seowon Nam / Art Sonje Center",
+        "imageSource": "https://designarcus.com/haneyl-choi-sleepwalking/",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "ary-yue-huang-artificial-life-one-leg-at-a-time-2022",
+    "title": "Artificial Life: One Leg at a Time",
+    "artist": "黄钺 / Ary-Yue Huang",
+    "year": "2022",
+    "medium": "多屏影像装置：Unity、ML-Agents、强化学习过程画面、显示屏与支架",
+    "description": "几块小屏幕各自展示虚拟代理在训练中学走路的片段。迈步、挣扎和失衡没有被剪成一段流畅的成功演示，而与其他阶段的动作并列。把训练过程分布到不同高度和位置的屏幕后，作品让观众可以在展厅里来回比较那些通常不会被展示的试错。",
+    "exhibition": "Ars Electronica 2022：Different Bodies, Different Myths，林茨；第四届费那奇动画周「环形迷宫」展览单元。",
+    "award": "",
+    "notes": "非 MuJoCo，资料确认使用 Unity ML-Agents；展示训练过程不等于在这个展场现场实时训练。林茨官网项目页标题处将 Huang 拼错，作者署名据本人资料。",
+    "tags": [
+      "多屏影像",
+      "强化学习",
+      "虚拟身体",
+      "训练过程"
+    ],
+    "group": "装置",
+    "work": "https://aryyuehuang.com/projects/artificial-life-one-leg.html",
+    "exhibitionurl": "https://ars.electronica.art/planetb/en/one-leg-at-a-time/",
+    "awardurl": "",
+    "image": "assets/daily-20261212-ary-yue-huang-artificial-life-one-leg-at-a-time-2022.jpg",
+    "imageNote": "林茨现场的小屏、支架与地面屏布置；不把背景其他物件计入作品。",
+    "credit": "Florian Voggeneder / Ars Electronica",
+    "imageSource": "https://ars.electronica.art/planetb/en/one-leg-at-a-time/",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Artificial Life: One Leg at a Time",
+      "黄钺 / Ary-Yue Huang",
+      "黄钺 / Ary-Yue Huang"
+    ],
+    "verificationSources": [
+      "https://aryyuehuang.com/projects/artificial-life-one-leg.html",
+      "https://ars.electronica.art/planetb/en/one-leg-at-a-time/"
+    ],
+    "number": 248,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261212-ary-yue-huang-artificial-life-one-leg-at-a-time-2022-second.jpg",
+        "imageNote": "观众靠近单个支架上的屏幕观看。",
+        "credit": "Florian Voggeneder / Ars Electronica",
+        "imageSource": "https://ars.electronica.art/planetb/en/one-leg-at-a-time/",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "audry-gagne-morphosis-2024",
+    "title": "Morphosis",
+    "artist": "Sofian Audry、Rosalie D. Gagné",
+    "year": "2024",
+    "medium": "强化学习装置：三个带硅胶覆层的球状机器体、嵌入式驱动与传感、彩色灯光与实时图形显示",
+    "description": "三个球状机器体用相同的学习算法尝试静止、周期倾斜或到达某处。外形和触地条件不同，动作就会以不同方式失败。绿色与红色透过硅胶皮肤显出正负反馈，实时图形显示同步呈现其感知和进展。装置真正可看的不是任务完成，而是机器在环境中犹豫、调整的过程。",
+    "exhibition": "MILIEUX（2024 年研究阶段）；Neuberger Museum of Art，纽约州 Purchase（2024 年 9 月 18 日至 12 月 22 日，正式首展）。",
+    "award": "",
+    "notes": "两张图是艺术家明确标注的 MILIEUX 2024 现场，不标为 Neuberger 首展。Morphoses 为法文题名。",
+    "tags": [
+      "机器行为",
+      "强化学习",
+      "硅胶",
+      "实体装置"
+    ],
+    "group": "装置",
+    "work": "https://sofianaudry.com/works/morphosis/",
+    "exhibitionurl": "https://hexagram.ca/en/demo53-morphoses/",
+    "awardurl": "",
+    "image": "assets/daily-20261212-audry-gagne-morphosis-2024.jpg",
+    "imageNote": "三个机器体在 MILIEUX 场地内，色光透过不同的表皮。",
+    "credit": "Léa Martin / MILIEUX",
+    "imageSource": "https://sofianaudry.com/works/morphosis/",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Morphosis",
+      "Sofian Audry、Rosalie D. Gagné",
+      "Sofian Audry、Rosalie D. Gagné"
+    ],
+    "verificationSources": [
+      "https://sofianaudry.com/works/morphosis/",
+      "https://hexagram.ca/en/demo53-morphoses/"
+    ],
+    "number": 249,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261212-audry-gagne-morphosis-2024-second.jpg",
+        "imageNote": "另一视角同时显示机器体与观众的身体尺度。",
+        "credit": "Léa Martin / MILIEUX",
+        "imageSource": "https://sofianaudry.com/works/morphosis/",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "yang-ah-ham-undefined-panorama-4-0-2026",
+    "title": "Undefined Panorama 4.0",
+    "artist": "Yang Ah Ham",
+    "year": "2026",
+    "medium": "八通道影像装置，彩色、有声，22 分钟",
+    "description": "八路影像把本来在单一画框中先后出现的社会叙事放到沿墙展开的同一空间。观众进入影像之间，随站位改变自己看见的片段和并置。作品并不让操作者控制影像，而用空间构图让背后相连的经济、技术和个人生活不再服从一种观看顺序。",
+    "exhibition": "Yang Ah Ham: Undefined Panorama，Art Sonje Center，首尔（2026 年 7 月 31 日至 10 月 4 日）。",
+    "award": "",
+    "notes": "单列八通道 4.0，不和 2018 年至今的研究项目、2019 年的 2.0 单通道版或同展其他作品合并。馆方注明 22 分钟。",
+    "tags": [
+      "多通道影像",
+      "空间展演",
+      "社会结构",
+      "沉浸式安装"
+    ],
+    "group": "装置",
+    "work": "https://artsonje.org/en/exhibition/yang-ah-ham-undefined-panorama/",
+    "exhibitionurl": "https://artsonje.org/en/exhibition/yang-ah-ham-undefined-panorama/",
+    "awardurl": "",
+    "image": "assets/daily-20261212-yang-ah-ham-undefined-panorama-4-0-2026.jpg",
+    "imageNote": "Art Sonje Center 现场，可见多面展开的投影和观众站立的中央空间。",
+    "credit": "Seowon Nam / Art Sonje Center",
+    "imageSource": "https://artsonje.org/en/exhibition/yang-ah-ham-undefined-panorama/",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Undefined Panorama 4.0",
+      "Yang Ah Ham",
+      "Yang Ah Ham"
+    ],
+    "verificationSources": [
+      "https://artsonje.org/en/exhibition/yang-ah-ham-undefined-panorama/"
+    ],
+    "number": 250,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261212-yang-ah-ham-undefined-panorama-4-0-2026-second.jpg",
+        "imageNote": "同一件作品在另一组影像时刻的现场视角。",
+        "credit": "Seowon Nam / Art Sonje Center",
+        "imageSource": "https://artsonje.org/en/exhibition/yang-ah-ham-undefined-panorama/",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "sebastien-robert-all-but-silent-2026",
+    "title": "All But Silent",
+    "artist": "Sébastien Robert",
+    "year": "2026",
+    "medium": "视听装置：24 分 44 秒影片、多通道声音、自制软件、铝制座具兼互动构件",
+    "description": "影片从研究者在斯瓦尔巴布设天线和麦克风出发，寻找极光是否伴有可感的声音。放映空间里，弧形铝构件既能坐，也把观众的动作连接到实时极光数据，使影片之外的现场听觉有另一层变化。银幕里的调查和座位上的听觉因此没有完全重合。",
+    "exhibition": "Sonic Acts Biennial 2026，Sounds of Skies, Forests of Instability，Het Documentaire Paviljoen / IDFA Institute，阿姆斯特丹；Sonic Acts 与 Ultima 联合制作。",
+    "award": "",
+    "notes": "这是阿姆斯特丹的装置版本；2026 年 9 月于奥斯陆 Ultima 首映的独立短片版本不当成同一展出方式。实时数据不等于实时播放极光录音。",
+    "tags": [
+      "声音装置",
+      "实时数据",
+      "观众感应",
+      "影像"
+    ],
+    "group": "装置",
+    "work": "https://sebastienrobert.nl/All-But-Silent",
+    "exhibitionurl": "https://sonicacts.com/archive/sab26-sebastien-robert",
+    "awardurl": "",
+    "image": "assets/daily-20261212-sebastien-robert-all-but-silent-2026.jpg",
+    "imageNote": "IDFA 展场的铝构件、坐席观众和影像同框。",
+    "credit": "Pieter Kers / Beeld.nu",
+    "imageSource": "https://sonicacts.com/archive/sab26-sebastien-robert",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "All But Silent",
+      "Sébastien Robert",
+      "Sébastien Robert"
+    ],
+    "verificationSources": [
+      "https://sebastienrobert.nl/All-But-Silent",
+      "https://sonicacts.com/archive/sab26-sebastien-robert",
+      "https://www.flickr.com/photos/sonicacts/55130118791"
+    ],
+    "number": 251,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261212-sebastien-robert-all-but-silent-2026-second.jpg",
+        "imageNote": "同一展场另一个视角与影片画面。",
+        "credit": "Pieter Kers / Beeld.nu",
+        "imageSource": "https://www.flickr.com/photos/sonicacts/55130118791",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
   }
 ]
