@@ -11083,5 +11083,259 @@
         "imageFit": "contain"
       }
     ]
+  },
+  {
+    "id": "puck-wacki-in-resonance-2025",
+    "title": "In Resonance",
+    "artist": "Puck Wacki",
+    "year": "2025",
+    "medium": "动态声音装置：钢弦、电磁铁、磁性拾音器、扬声器与缓慢转动的反射板",
+    "description": "十四根钢弦不经敲击，由电磁铁带动振动。拾音器把声音送给散布在场地的扬声器，再由缓慢转动的反射板改变传播方向。观众移动时，听见的并不是另一段录音，而是同一套装置在不同位置相互叠加或消退的声音。",
+    "exhibition": "Conflux Festival 2025：Rites of Decay，Katoenhuis，鹿特丹，荷兰，9 月 18–21 日；Conflux 委约。",
+    "award": "",
+    "notes": "观众的走动改变听到的声音组合，不把它写成传感器遥控；照片均为 Conflux 现场。",
+    "tags": [
+      "声音装置",
+      "机械运动",
+      "共振",
+      "空间感知"
+    ],
+    "group": "装置",
+    "work": "https://puckwacki.nl/in-resonance",
+    "exhibitionurl": "https://www.confluxfestival.nl/in-resonance-puck-wacki/",
+    "awardurl": "",
+    "image": "assets/daily-20261213-puck-wacki-in-resonance-2025.jpg",
+    "imageNote": "现场可见沿空间分布的反射板与支架。",
+    "credit": "Pieter Kers / Beeld.nu",
+    "imageSource": "https://puckwacki.nl/in-resonance",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "In Resonance",
+      "Puck Wacki",
+      "Puck Wacki"
+    ],
+    "verificationSources": [
+      "https://puckwacki.nl/in-resonance",
+      "https://www.confluxfestival.nl/in-resonance-puck-wacki/"
+    ],
+    "number": 252,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261213-puck-wacki-in-resonance-2025-second.jpg",
+        "imageNote": "弦组近景，可见与空间中反射板分开的发声构件。",
+        "credit": "Pieter Kers / Beeld.nu",
+        "imageSource": "https://puckwacki.nl/in-resonance",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "vytas-jankauskas-life-forever-2026",
+    "title": "Life Forever",
+    "artist": "Vytas Jankauskas",
+    "year": "2026",
+    "medium": "沉浸式装置与互动影片：ASIC 矿机、水箱、仿真水母、声光投影与卡拉 OK",
+    "description": "展厅被布置成一间由加密货币矿机供热的水母养生馆。影片主持人 Lola 让观众在利润和热量之间作选择，部分选择会把人引到卡拉 OK 台上。矿机通常被网站界面藏起来的耗电和发热，在这间虚构的消费空间里成了观众要面对的取舍。",
+    "exhibition": "Can Meeple Escape the Neurophoria?，FACT Liverpool，英国，2026 年 2 月 6 日至 4 月 26 日；FACT 委约。",
+    "award": "",
+    "notes": "FACT 无障碍展陈说明明确水箱中是仿真水母；作者及馆方作品页使用 2026 年，不沿用早期资料的 2025。",
+    "tags": [
+      "互动影片",
+      "能源",
+      "计算基础设施",
+      "装置"
+    ],
+    "group": "装置",
+    "work": "https://vjnks.com/projects/life-forever",
+    "exhibitionurl": "https://www.fact.co.uk/event/can-meeple-escape-the-neurophoria",
+    "awardurl": "",
+    "image": "assets/daily-20261213-vytas-jankauskas-life-forever-2026.jpg",
+    "imageNote": "展厅中的影片、矿机与水箱。",
+    "credit": "Rob Battersby / FACT Liverpool",
+    "imageSource": "https://www.fact.co.uk/artwork/life-forever-2026",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Life Forever",
+      "Vytas Jankauskas",
+      "Vytas Jankauskas"
+    ],
+    "verificationSources": [
+      "https://vjnks.com/projects/life-forever",
+      "https://www.fact.co.uk/event/can-meeple-escape-the-neurophoria",
+      "https://www.fact.co.uk/artwork/life-forever-2026"
+    ],
+    "number": 253,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261213-vytas-jankauskas-life-forever-2026-second.jpg",
+        "imageNote": "同件作品水箱和风扇装置近景。",
+        "credit": "Rob Battersby / FACT Liverpool",
+        "imageSource": "https://www.fact.co.uk/event/can-meeple-escape-the-neurophoria",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "hannah-weinberger-as-if-i-became-upside-down-2022",
+    "title": "As if I became upside down, right side up",
+    "artist": "Hannah Weinberger",
+    "year": "2022（系列；图示 2024 年 HEK 户外装置）",
+    "medium": "声音雕塑：三块内部加工的漂砾、内置音轨、艺术家人声与打击乐预设",
+    "description": "三块看似普通的巨石从内部被做成共鸣体，各自播放一条音轨。人声和敲击有时同步，有时从另一块石头接续；声音从石面传出，路过的人可以停步或换位置寻找声源。装置没有把电子设备做成视觉焦点，而借石头意外的发声改变一条日常通道。",
+    "exhibition": "HEK 与 Kunsthaus Baselland 之间的 Gleisfeld，瑞士巴塞尔地区；自 2024 年 4 月永久设置。",
+    "award": "",
+    "notes": "记录 HEK 户外三石组，不把持续创作的全部系列当成同一件定置。",
+    "tags": [
+      "声音雕塑",
+      "公共空间",
+      "多声部",
+      "石材"
+    ],
+    "group": "装置",
+    "work": "https://hek.ch/sammlung/kunstwerke/as-if-i-became-upside-down-right-side-up/",
+    "exhibitionurl": "https://hek.ch/sammlung/kunstwerke/as-if-i-became-upside-down-right-side-up/",
+    "awardurl": "",
+    "image": "assets/daily-20261213-hannah-weinberger-as-if-i-became-upside-down-2022.jpg",
+    "imageNote": "沿建筑布置的石组和行走通道。",
+    "credit": "Gina Folly / HEK",
+    "imageSource": "https://hek.ch/sammlung/kunstwerke/as-if-i-became-upside-down-right-side-up/",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "As if I became upside down, right side up",
+      "Hannah Weinberger",
+      "Hannah Weinberger"
+    ],
+    "verificationSources": [
+      "https://hek.ch/sammlung/kunstwerke/as-if-i-became-upside-down-right-side-up/"
+    ],
+    "number": 254,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261213-hannah-weinberger-as-if-i-became-upside-down-2022-second.jpg",
+        "imageNote": "靠近轨道的一块发声石与周边地面。",
+        "credit": "Gina Folly / HEK",
+        "imageSource": "https://hek.ch/sammlung/kunstwerke/as-if-i-became-upside-down-right-side-up/",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "sasha-stiles-a-living-poem-2025",
+    "title": "A LIVING POEM",
+    "artist": "Sasha Stiles",
+    "year": "2025（图示 2026 年 ZKM 版）",
+    "medium": "生成式语言装置：定制语言模型、语料、声音、影像与大型数码屏幕",
+    "description": "一首诗没有固定的终稿，而在约一小时的周期里不断更新。定制语言模型所生成的段落与声音、图形共同出现在一块大型屏幕上。卡尔斯鲁厄版本还加入艺术家的家族经历和女性计算史材料；同一件作品移到另一座城市，改变的不只是显示屏，也包括文本能调用的素材。",
+    "exhibition": "纽约 MoMA，2025 年 9 月 10 日至 2026 年 3 月 3 日；The Screen #2，ZKM，德国卡尔斯鲁厄，2026 年 3 月 28 日起。",
+    "award": "",
+    "notes": "两张照片均为 2026 年 ZKM 展陈；未把屏幕共看写成观众实时控制。",
+    "tags": [
+      "生成式文本",
+      "数字诗歌",
+      "声音",
+      "大型屏幕"
+    ],
+    "group": "装置",
+    "work": "https://zkm.de/en/press/the-screen-2-a-poem-that-never-stops-writing-itself",
+    "exhibitionurl": "https://zkm.de/en/press/the-screen-2-a-poem-that-never-stops-writing-itself",
+    "awardurl": "",
+    "image": "assets/daily-20261213-sasha-stiles-a-living-poem-2025.jpg",
+    "imageNote": "ZKM 展场，网格构图及座位。",
+    "credit": "Felix Grünschloß / ZKM；© Sasha Stiles、ZKM",
+    "imageSource": "https://zkm.de/en/press/the-screen-2-a-poem-that-never-stops-writing-itself",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "A LIVING POEM",
+      "Sasha Stiles",
+      "Sasha Stiles"
+    ],
+    "verificationSources": [
+      "https://zkm.de/en/press/the-screen-2-a-poem-that-never-stops-writing-itself"
+    ],
+    "number": 255,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261213-sasha-stiles-a-living-poem-2025-second.jpg",
+        "imageNote": "同一展陈的另一文本／色彩状态。",
+        "credit": "Felix Grünschloß / ZKM；© Sasha Stiles、ZKM",
+        "imageSource": "https://zkm.de/en/press/the-screen-2-a-poem-that-never-stops-writing-itself",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "gavin-gayagoy-doomscroll-1-2025",
+    "title": "Doomscroll_1",
+    "artist": "Gavin Gayagoy",
+    "year": "2025",
+    "medium": "互动影片／游戏装置：摄影测量场景、电脑与输入设备、多面影像、声音",
+    "description": "观众能控制穿过数字场景的速度，却不能决定路线或何时转入下一个世界。日常环境经摄影测量重新组成，普通与奇异的画面不断接续。作品把手机上随手划过的动作拆开：手似乎一直在操作，但真正决定接下来看到什么的权力并不在操作者手里。",
+    "exhibition": "Helen Anna Flanagan & Gavin Gayagoy，FACT Liverpool，英国，2025 年 8 月 29 日至 11 月 23 日；FACT 与 Lucid Games 联合委约。",
+    "award": "",
+    "notes": "声音由 Kiik Amor 创作。这里记录 FACT 的大型展陈版本。",
+    "tags": [
+      "游戏装置",
+      "互动影片",
+      "摄影测量",
+      "观看控制"
+    ],
+    "group": "装置",
+    "work": "https://www.fact.co.uk/artwork/doomscroll-1",
+    "exhibitionurl": "https://www.fact.co.uk/event/helen-anna-flanagan-gavin-gayagoy",
+    "awardurl": "",
+    "image": "assets/daily-20261213-gavin-gayagoy-doomscroll-1-2025.jpg",
+    "imageNote": "展厅全景，可见游戏座席与多面影像。",
+    "credit": "Rob Battersby / FACT Liverpool",
+    "imageSource": "https://www.fact.co.uk/artwork/doomscroll-1",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Doomscroll_1",
+      "Gavin Gayagoy",
+      "Gavin Gayagoy"
+    ],
+    "verificationSources": [
+      "https://www.fact.co.uk/artwork/doomscroll-1",
+      "https://www.fact.co.uk/event/helen-anna-flanagan-gavin-gayagoy"
+    ],
+    "number": 256,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261213-gavin-gayagoy-doomscroll-1-2025-second.jpg",
+        "imageNote": "观众与互动屏幕的关系。",
+        "credit": "Kieran Irvine / FACT Liverpool",
+        "imageSource": "https://www.fact.co.uk/artwork/doomscroll-1",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
   }
 ]
