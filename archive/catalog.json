@@ -11337,5 +11337,238 @@
         "imageFit": "contain"
       }
     ]
+  },
+  {
+    "id": "hoonida-kim-fine-tuning-human-sense-2-1-2026",
+    "title": "Fine-Tuning Human Sense 2.1",
+    "artist": "Hoonida Kim",
+    "year": "2026",
+    "medium": "沉浸式交互装置：广角视觉采集、计算机视觉处理、多块屏幕、空间声音与支架",
+    "description": "感知装置把视野扩展至接近 360 度，换来的却不是更清楚的世界：轮廓先出现，细节则淹没在噪点中，需要停顿、集中和反复眨眼才逐渐清晰。装置借用昆虫复眼与自动驾驶摄像头的视觉方式，让人体验机器替自己预先整理视野时，究竟看到了什么，又失去了什么。",
+    "exhibition": "Body, Under Experiment，釜山现代美术馆，2026 年 5 月 29 日至 7 月 19 日；Ars Electronica Festival 2026，奥地利林茨。",
+    "award": "",
+    "notes": "Ars Electronica 版本与韩国国立现代美术馆共同组织；不把不同地点的展陈照片混称为同场。",
+    "tags": [
+      "感知装置",
+      "计算机视觉",
+      "身体",
+      "交互影像"
+    ],
+    "group": "装置",
+    "work": "https://ars.electronica.art/negotiatinghumanity/en/view/fine-tuning-human-sense-2-1-38538ddb450c8153b230e1635b0b9b58/",
+    "exhibitionurl": "https://www.busan.go.kr/moca_en/program02/1732652",
+    "awardurl": "",
+    "image": "assets/daily-20261214-hoonida-kim-fine-tuning-human-sense-2-1-2026.jpg",
+    "imageNote": "林茨现场，观众在白色结构内观看多屏影像。",
+    "credit": "Tom Mesic / Ars Electronica",
+    "imageSource": "https://ars.electronica.art/negotiatinghumanity/en/view/fine-tuning-human-sense-2-1-38538ddb450c8153b230e1635b0b9b58/",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Fine-Tuning Human Sense 2.1",
+      "Hoonida Kim",
+      "Hoonida Kim"
+    ],
+    "verificationSources": [
+      "https://ars.electronica.art/negotiatinghumanity/en/view/fine-tuning-human-sense-2-1-38538ddb450c8153b230e1635b0b9b58/",
+      "https://www.busan.go.kr/moca_en/program02/1732652"
+    ],
+    "number": 257,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261214-hoonida-kim-fine-tuning-human-sense-2-1-2026-second.jpg",
+        "imageNote": "官方项目图：从白色结构内看屏幕和支架；不标为林茨现场。",
+        "credit": "Studio Jeongbiso / HOONIDA STUDIO",
+        "imageSource": "https://ars.electronica.art/negotiatinghumanity/en/view/fine-tuning-human-sense-2-1-38538ddb450c8153b230e1635b0b9b58/",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "geist-engelhardt-hard-times-soft-sounds-2021",
+    "title": "Hard Times – Soft Sounds",
+    "artist": "Moritz Simon Geist、Jonas Engelhardt",
+    "year": "2021–2025",
+    "medium": "动态声音装置：贝壳、水、低速电机、电子元件与铝制支架",
+    "description": "贝壳内盛水，电机缓缓转动贝壳，带动其中的气泡移动。没有麦克风或扬声器，声音直接来自贝壳和水，靠得很近才能听清。壳的大小、曲面和水量不同，每台小机器的节奏也不同。装置的结构近乎一样，听到的却不是一组整齐的机械合奏。",
+    "exhibition": "Plásmata 3，Onassis Stegi，雅典（2025 年 5 月 27 日至 6 月 15 日）；另见 Ars Electronica Festival 2026。",
+    "award": "",
+    "notes": "Onassis 标注作品始于 2021 年，艺术家页面给出 2021–2025 且并列 Jonas Engelhardt。两图为雅典展陈。",
+    "tags": [
+      "动态声雕塑",
+      "声学",
+      "贝壳",
+      "低速机械"
+    ],
+    "group": "装置",
+    "work": "https://www.moritzsimongeist.com/works/hard-times-soft-sounds",
+    "exhibitionurl": "https://www.onassis.org/art/works/hard-times-soft-sounds",
+    "awardurl": "",
+    "image": "assets/daily-20261214-geist-engelhardt-hard-times-soft-sounds-2021.jpg",
+    "imageNote": "现场一组贝壳、支架与底座。",
+    "credit": "Pinelopi Gerasimou / Onassis Stegi",
+    "imageSource": "https://www.moritzsimongeist.com/works/hard-times-soft-sounds",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Hard Times – Soft Sounds",
+      "Moritz Simon Geist、Jonas Engelhardt",
+      "Moritz Simon Geist、Jonas Engelhardt"
+    ],
+    "verificationSources": [
+      "https://www.moritzsimongeist.com/works/hard-times-soft-sounds",
+      "https://www.onassis.org/art/works/hard-times-soft-sounds"
+    ],
+    "number": 258,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261214-geist-engelhardt-hard-times-soft-sounds-2021-second.jpg",
+        "imageNote": "观众靠近单组构件聆听，可见装置的身体尺度。",
+        "credit": "Pinelopi Gerasimou / Onassis Stegi",
+        "imageSource": "https://www.moritzsimongeist.com/works/hard-times-soft-sounds",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "simone-niquille-beauty-and-the-beep-2024",
+    "title": "Beauty and The Beep",
+    "artist": "Simone C Niquille",
+    "year": "2024",
+    "medium": "高清影像：Unity 录制、虚拟家居场景与立体声，13 分 40 秒",
+    "description": "一把叫 Bertil 的宜家椅子在虚拟样板房里试着走动、找地方坐下。椅子的行动来自 Unity 中的机器学习训练，通知音则取代童话里的野兽。房间原型是用于展示家用机器人的样板房。让家具成为行动主角，影片把一个具体问题摆到眼前：家先要被怎样标准化，才会成为机器看得懂的环境？",
+    "exhibition": "EXPOSED Torino Foto Festival，Gallerie d’Italia Torino，2024 年 5 月 2 日至 6 月 2 日；以影像装置展出于 Kunsthalle Osnabrück，2026 年 11 月 7 日至 2027 年 2 月 21 日。",
+    "award": "",
+    "notes": "创意技术 Cailean Finn。仅记录影片及其已核实的展出，不将同场的椅子雕塑当成影片，也不称展场有实时训练。所用图片是官方电影画面，不是现场照。",
+    "tags": [
+      "计算影像",
+      "机器学习",
+      "虚拟家居",
+      "物体行为"
+    ],
+    "group": "装置",
+    "work": "https://www.technofle.sh/beauty-and-the-beep.html",
+    "exhibitionurl": "https://exposed.to.it/en/archive/beauty-and-the-beep",
+    "awardurl": "",
+    "image": "assets/daily-20261214-simone-niquille-beauty-and-the-beep-2024.jpg",
+    "imageNote": "都灵主办方发布的作品画面：椅子停在沙发上。",
+    "credit": "© Simone C Niquille / technoflesh Studio",
+    "imageSource": "https://exposed.to.it/en/archive/beauty-and-the-beep",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Beauty and The Beep",
+      "Simone C Niquille",
+      "Simone C Niquille"
+    ],
+    "verificationSources": [
+      "https://www.technofle.sh/beauty-and-the-beep.html",
+      "https://exposed.to.it/en/archive/beauty-and-the-beep"
+    ],
+    "number": 259,
+    "additionalImages": []
+  },
+  {
+    "id": "jan-zuiderveld-life-on-fact-2026",
+    "title": "Life on FACT",
+    "artist": "Jan Zuiderveld",
+    "year": "2026",
+    "medium": "表演性互动装置：老式广播摄像机、视频输入、神经网络与合成语音",
+    "description": "一台看上去用于拍摄自然纪录片的旧摄像机被对准展厅里的人。系统根据画面实时配上类似自然纪录片的旁白。摄影机转向新的对象，叙述也跟着改变：原本在观看作品的人忽然成了被解释的对象。这个转换让摄像机的取景与旁白的判断分别变得可见、可听。",
+    "exhibition": "Can Meeple Escape the Neurophoria?，FACT Liverpool，2026 年 2 月 6 日至 4 月 26 日。",
+    "award": "",
+    "notes": "叙述声音是模型合成的类自然纪录片声线，不是原主持人的录音或参与。没有把同展的咖啡机、柜体混入这件作品。",
+    "tags": [
+      "互动装置",
+      "实时影像",
+      "合成语音",
+      "观看关系"
+    ],
+    "group": "装置",
+    "work": "https://www.fact.co.uk/artwork/life-on-fact",
+    "exhibitionurl": "https://www.fact.co.uk/event/can-meeple-escape-the-neurophoria",
+    "awardurl": "",
+    "image": "assets/daily-20261214-jan-zuiderveld-life-on-fact-2026.jpg",
+    "imageNote": "FACT 现场，广播摄像机与绿幕装置。",
+    "credit": "Rob Battersby / FACT Liverpool",
+    "imageSource": "https://www.fact.co.uk/artwork/life-on-fact",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Life on FACT",
+      "Jan Zuiderveld",
+      "Jan Zuiderveld"
+    ],
+    "verificationSources": [
+      "https://www.fact.co.uk/artwork/life-on-fact",
+      "https://www.fact.co.uk/event/can-meeple-escape-the-neurophoria"
+    ],
+    "number": 260,
+    "additionalImages": []
+  },
+  {
+    "id": "sahjan-kooner-darkforest-zone-of-ghosts-2026",
+    "title": "(darkforest) The Zone of Ghosts",
+    "artist": "Sahjan Kooner",
+    "year": "2026",
+    "medium": "参与式装置：数字游戏、桌游、影像、场景结构及共同制作的物件",
+    "description": "展厅里的环形结构把游戏桌、篝火场景和参与者想象的文物连在一起。地方青年与艺术家一起编写物件和故事，部分场景又成为共拍影片的片场。游戏不是只供个人闯关的界面，也提供一套共同决定哪些地方历史能够被留下、哪些未来可以被设想的规则。",
+    "exhibition": "FACT Liverpool，2026 年 5 月 22 日至 8 月 16 日；FACT 委约，与 Global Friends、Unity Youth、Young Inspectors 的青年参与者合作。",
+    "award": "",
+    "notes": "Poppy Curran Jones 开发数字游戏，An Endless Supply 设计桌游。记录正式作品页所列装置，不把独立网游或后加影片视为整件。",
+    "tags": [
+      "游戏装置",
+      "协作叙事",
+      "场景",
+      "社区参与"
+    ],
+    "group": "装置",
+    "work": "https://www.fact.co.uk/artwork/darkforest-the-zone-of-ghosts-2026",
+    "exhibitionurl": "https://www.fact.co.uk/event/sahjan-kooner",
+    "awardurl": "",
+    "image": "assets/daily-20261214-sahjan-kooner-darkforest-zone-of-ghosts-2026.jpg",
+    "imageNote": "装置的边界结构与旁侧屏幕。",
+    "credit": "Rob Battersby / FACT Liverpool",
+    "imageSource": "https://www.fact.co.uk/artwork/darkforest-the-zone-of-ghosts-2026",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "(darkforest) The Zone of Ghosts",
+      "Sahjan Kooner",
+      "Sahjan Kooner"
+    ],
+    "verificationSources": [
+      "https://www.fact.co.uk/artwork/darkforest-the-zone-of-ghosts-2026",
+      "https://www.fact.co.uk/event/sahjan-kooner"
+    ],
+    "number": 261,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261214-sahjan-kooner-darkforest-zone-of-ghosts-2026-second.jpg",
+        "imageNote": "另一空间内的游戏桌与座椅。",
+        "credit": "Rob Battersby / FACT Liverpool",
+        "imageSource": "https://www.fact.co.uk/artwork/darkforest-the-zone-of-ghosts-2026",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
   }
 ]
