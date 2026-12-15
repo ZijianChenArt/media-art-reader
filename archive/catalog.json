@@ -11570,5 +11570,165 @@
         "imageFit": "contain"
       }
     ]
+  },
+  {
+    "id": "lucile-schworer-merz-meteo-flux-2026",
+    "title": "meteo flux – eine Symphonie der Atmosphäre",
+    "artist": "Lucile Schwörer-Merz",
+    "year": "2026",
+    "medium": "场域特定声音与灯光装置：树雕塑、活树、气象数据、现场录音、振动与临近感应",
+    "description": "园中一株枯树震动发声，把当下气温和过去四十年的平均值之间的差距转成可听、可触的变化。周围四棵活树则在有人靠近时加入各自的声音，声音在树之间移动。走近一棵树能改变局部声场，却不能把整片气候变成由人控制的乐器。",
+    "exhibition": "Media art is here 2026，Fasanengarten，德国卡尔斯鲁厄，2026 年 8 月 13 日至 9 月 13 日。",
+    "award": "",
+    "notes": "卡尔斯鲁厄理工学院提供气象站与气候数据；邻近茶亭的 Climate Forest 是独立的延伸展陈，未混用其照片。",
+    "tags": [
+      "声音装置",
+      "气候数据",
+      "感应",
+      "场域"
+    ],
+    "group": "装置",
+    "work": "https://www.cityofmediaarts.de/de/werke/meteo-flux-2026/",
+    "exhibitionurl": "https://www.cityofmediaarts.de/en/events/media-art-is-here-2026/",
+    "awardurl": "",
+    "image": "assets/daily-20261215-lucile-schworer-merz-meteo-flux-2026.jpg",
+    "imageNote": "暮色中的 Fasanengarten 现场：枯树雕塑与周边活树。",
+    "credit": "Felix Grünschloß / © Stadt Karlsruhe, Kulturamt",
+    "imageSource": "https://www.cityofmediaarts.de/de/werke/meteo-flux-2026/",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "meteo flux – eine Symphonie der Atmosphäre",
+      "Lucile Schwörer-Merz",
+      "Lucile Schwörer-Merz"
+    ],
+    "verificationSources": [
+      "https://www.cityofmediaarts.de/de/werke/meteo-flux-2026/",
+      "https://www.cityofmediaarts.de/en/events/media-art-is-here-2026/"
+    ],
+    "number": 262,
+    "additionalImages": []
+  },
+  {
+    "id": "livi-wilmore-padded-cell-2026",
+    "title": "Padded Cell",
+    "artist": "Livi Wilmore",
+    "year": "2026",
+    "medium": "可游玩装置：电子游戏、软体游乐结构、屏幕与展厅布景",
+    "description": "艺术家把 1990 年代 Kai Krause 那种柔软、友好的界面美学做成一间成人游乐室。鲜艳的软垫和简易游戏让人愿意坐下，温和的邀请也延长了停留。作品给屏幕界面安排了一个真实的房间，让舒适与难以离开同时落在身体上。",
+    "exhibition": "BRB，FACT Liverpool，英国利物浦，2026 年 9 月 18 日至 12 月 6 日。",
+    "award": "",
+    "notes": "装置标题来自 FACT 单件作品记录，不把同场另外两件算入本作。",
+    "tags": [
+      "游戏装置",
+      "界面",
+      "软体空间",
+      "注意力"
+    ],
+    "group": "装置",
+    "work": "https://www.fact.co.uk/artwork/padded-cell-2026",
+    "exhibitionurl": "https://www.fact.co.uk/event/brb",
+    "awardurl": "",
+    "image": "assets/daily-20261215-livi-wilmore-padded-cell-2026.jpg",
+    "imageNote": "展厅中的软体游乐区和围栏。",
+    "credit": "Rob Battersby / FACT Liverpool",
+    "imageSource": "https://www.fact.co.uk/artwork/padded-cell-2026",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Padded Cell",
+      "Livi Wilmore",
+      "Livi Wilmore"
+    ],
+    "verificationSources": [
+      "https://www.fact.co.uk/artwork/padded-cell-2026",
+      "https://www.fact.co.uk/event/brb"
+    ],
+    "number": 263,
+    "additionalImages": []
+  },
+  {
+    "id": "mrs-luva-luva-tap-tap-tippety-tap-2026",
+    "title": "Tap Tap Tippety Tap",
+    "artist": "Mrs Luva-Luva",
+    "year": "2026",
+    "medium": "混合媒介装置：影像、雕塑、超市货架与声音",
+    "description": "一名习惯在网上公开情绪的虚构人物，在影片里失去面貌，成了可以批量摆放的商品。展厅把片中的大语言模型超市做成真实过道：货架上是相似的肉色团块，经过时还能听到不同声音的提问。数据被商品化不再只是一个说法，观众就站在挑货的位置上。",
+    "exhibition": "BRB，FACT Liverpool，英国利物浦，2026 年 9 月 18 日至 12 月 6 日。",
+    "award": "",
+    "notes": "FACT 标注创作使用 Meshy 和 Higgsfield AI，不把影片中的虚构过程说成实际制作机制。",
+    "tags": [
+      "影像装置",
+      "雕塑",
+      "平台文化",
+      "人工智能"
+    ],
+    "group": "装置",
+    "work": "https://www.fact.co.uk/artwork/tap-tap-tippety-tap-2026",
+    "exhibitionurl": "https://www.fact.co.uk/event/brb",
+    "awardurl": "",
+    "image": "assets/daily-20261215-mrs-luva-luva-tap-tap-tippety-tap-2026.jpg",
+    "imageNote": "展陈现场的绿色货架与肉色团块雕塑。",
+    "credit": "Rob Battersby / FACT Liverpool",
+    "imageSource": "https://www.fact.co.uk/artwork/tap-tap-tippety-tap-2026",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Tap Tap Tippety Tap",
+      "Mrs Luva-Luva",
+      "Mrs Luva-Luva"
+    ],
+    "verificationSources": [
+      "https://www.fact.co.uk/artwork/tap-tap-tippety-tap-2026",
+      "https://www.fact.co.uk/event/brb"
+    ],
+    "number": 264,
+    "additionalImages": []
+  },
+  {
+    "id": "joseph-wilk-cripship-2024",
+    "title": "CripShip",
+    "artist": "Joseph Wilk",
+    "year": "2024",
+    "medium": "参与式装置：桌面角色扮演游戏、档案场景、展示柜与视听材料",
+    "description": "玩家扮演虚构部门的调查员，围桌处理由真实事件启发的人工智能事故。主持人给出情境，应对方式由玩家共同即兴决定。展览把这套游戏放进一个可走入的办公场景：来访者可以翻看案件、创建角色；残障者的经验成为改写规则的能力，而不只是故事里的题材。",
+    "exhibition": "Can Meeple Escape the Neurophoria?，FACT Liverpool，英国利物浦，2026 年 2 月 6 日至 4 月 26 日；原作获 Watershed 的 More than AI Sandbox 委约。",
+    "award": "",
+    "notes": "年份按 FACT 作品页的 2024，区分 2026 年展陈版本。",
+    "tags": [
+      "桌游",
+      "参与式装置",
+      "残障经验",
+      "人工智能批评"
+    ],
+    "group": "装置",
+    "work": "https://www.fact.co.uk/artwork/cripship",
+    "exhibitionurl": "https://www.fact.co.uk/event/can-meeple-escape-the-neurophoria",
+    "awardurl": "",
+    "image": "assets/daily-20261215-joseph-wilk-cripship-2024.jpg",
+    "imageNote": "FACT 现场：案卷陈列、柜体和办公场景。",
+    "credit": "Rob Battersby / FACT Liverpool",
+    "imageSource": "https://www.fact.co.uk/artwork/cripship",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "CripShip",
+      "Joseph Wilk",
+      "Joseph Wilk"
+    ],
+    "verificationSources": [
+      "https://www.fact.co.uk/artwork/cripship",
+      "https://www.fact.co.uk/event/can-meeple-escape-the-neurophoria"
+    ],
+    "number": 265,
+    "additionalImages": []
   }
 ]
