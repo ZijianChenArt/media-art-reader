@@ -11730,5 +11730,199 @@
     ],
     "number": 265,
     "additionalImages": []
+  },
+  {
+    "id": "otomo-mochida-ito-ycam-dance-2026",
+    "title": "Dance",
+    "artist": "大友良英、持田敦子、伊藤隆之、YCAM",
+    "year": "2026",
+    "medium": "动态声音装置：拆屋回收的木柱与横梁、家用电器、日常物件与扬声器",
+    "description": "艺术家把从拆除现场回收的木柱和横梁搭进黑盒剧场，让原本支撑住家的结构可以活动。木构件自身的动静与家电、扬声器发出的杂音叠在一起，空间和声响不断改写彼此。它没有把旧屋搭回原样，而是让过去不该移动的部分成为即兴演出的一员。",
+    "exhibition": "《即興！》大友良英＋YCAM新作展，YCAM Studio A，日本山口市，2026 年 10 月 17 日至 2027 年 3 月 1 日；世界首展。",
+    "award": "",
+    "notes": "两图均为展览官网的《Dance》现场记录。部分现场演出另有市民参与，不写成日常观众必然能操控装置。",
+    "tags": [
+      "机械运动",
+      "声音装置",
+      "空间结构",
+      "即兴"
+    ],
+    "group": "装置",
+    "work": "https://otomo-sokkyo.ycam.jp/installations/",
+    "exhibitionurl": "https://www.ycam.jp/events/2026/improvisation/",
+    "awardurl": "",
+    "image": "assets/daily-20261216-otomo-mochida-ito-ycam-dance-2026.jpg",
+    "imageNote": "Studio A 全景：木构主体、黑盒空间与悬挂物。",
+    "credit": "中村マユ（ToLoLo Studio）/ YCAM",
+    "imageSource": "https://otomo-sokkyo.ycam.jp/installations/",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Dance",
+      "大友良英、持田敦子、伊藤隆之、YCAM",
+      "大友良英、持田敦子、伊藤隆之、YCAM"
+    ],
+    "verificationSources": [
+      "https://otomo-sokkyo.ycam.jp/installations/",
+      "https://www.ycam.jp/events/2026/improvisation/"
+    ],
+    "number": 266,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261216-otomo-mochida-ito-ycam-dance-2026-second.jpg",
+        "imageNote": "另一现场视角：近处悬吊木件及地面的结构投影。",
+        "credit": "中村マユ（ToLoLo Studio）/ YCAM",
+        "imageSource": "https://otomo-sokkyo.ycam.jp/installations/",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "paolo-almario-marmelade-the-last-supper-2026",
+    "title": "Marmelade: The Last Supper",
+    "artist": "Paolo Almario",
+    "year": "2026",
+    "medium": "动态装置：机器绘图机构、亚克力、果酱标签组成的马赛克肖像、餐桌与食物",
+    "description": "机器一点点拆下由果酱标签拼成的肖像，碎片落到参观者吃面包和果酱的餐桌上。艺术家把哥伦比亚政治语汇中指利益分配的“果酱”变回可以分享的食物；一套缓慢运转的机械同时拆解图像、积累碎片，把权力如何分配和被看见变成展厅中的具体动作。",
+    "exhibition": "Ars Electronica Festival 2026，奥地利林茨，FESTIVAL WALK；另于 Chroniques 数字想象双年展，法国马赛，2026。",
+    "award": "",
+    "notes": "记录艺术家标注的第三版；State of the ART(ist) 2026 主奖属于 Marmelade 项目。不同地点会重制肖像，不把项目系列所有版本视为同一次展出。",
+    "tags": [
+      "机器人装置",
+      "肖像",
+      "物质叙事",
+      "政治记忆"
+    ],
+    "group": "装置",
+    "work": "https://paoloalmario.com/portfolio/marmelade-the-last-supper/",
+    "exhibitionurl": "https://ars.electronica.art/negotiatinghumanity/en/view/marmelade-38c38ddb450c81949c1ecdc95cace360/",
+    "awardurl": "",
+    "image": "assets/daily-20261216-paolo-almario-marmelade-the-last-supper-2026.jpg",
+    "imageNote": "Ars Electronica 项目页所示的暗场与餐桌。",
+    "credit": "Tom Mesic / Ars Electronica（活动页图注）",
+    "imageSource": "https://ars.electronica.art/negotiatinghumanity/en/view/marmelade-38c38ddb450c81949c1ecdc95cace360/",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Marmelade: The Last Supper",
+      "Paolo Almario",
+      "Paolo Almario"
+    ],
+    "verificationSources": [
+      "https://paoloalmario.com/portfolio/marmelade-the-last-supper/",
+      "https://ars.electronica.art/negotiatinghumanity/en/view/marmelade-38c38ddb450c81949c1ecdc95cace360/"
+    ],
+    "number": 267,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261216-paolo-almario-marmelade-the-last-supper-2026-second.jpg",
+        "imageNote": "官方项目图：桌椅、马赛克肖像及装置结构；不标为特定展次。",
+        "credit": "Paolo Almario / Ars Electronica 项目页",
+        "imageSource": "https://ars.electronica.art/negotiatinghumanity/en/view/marmelade-38c38ddb450c81949c1ecdc95cace360/",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "daniel-hans-walter-metally-meadows-2026",
+    "title": "Metally Meadows",
+    "artist": "Daniel Hans Walter",
+    "year": "2026",
+    "medium": "互动声音装置：金属丝、金属板、木框、接触式麦克风、自制效果器、扬声器，120 × 120 厘米",
+    "description": "细金属丝密密地竖在金属板上，像一块可以用手拨动的草地。手指弯动或掠过金属丝时，接触麦克风把振动送到装置内部的自制效果器，再由扬声器播出。材料排布使人先看到草，触摸才听出这种“草”完全是另一种物质。",
+    "exhibition": "TIME OUT .14，Ars Electronica Center，奥地利林茨，2026 年 6 月 3 日至 7 月 26 日；另见 Ars Electronica Festival 2026。",
+    "award": "",
+    "notes": "描述依据机构公开的装置说明，不将作品与同名现场表演混为一谈。",
+    "tags": [
+      "互动声音",
+      "材料振动",
+      "接触式拾音",
+      "触觉"
+    ],
+    "group": "装置",
+    "work": "https://ars.electronica.art/center/en/metally-meadows/",
+    "exhibitionurl": "https://ars.electronica.art/mediaservice/en/2026/06/01/time-out-14/",
+    "awardurl": "",
+    "image": "assets/daily-20261216-daniel-hans-walter-metally-meadows-2026.jpg",
+    "imageNote": "林茨艺术节现场，参观者围着金属丝平台体验。",
+    "credit": "Tom Mesic / Ars Electronica",
+    "imageSource": "https://ars.electronica.art/negotiatinghumanity/en/recap2026/",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Metally Meadows",
+      "Daniel Hans Walter",
+      "Daniel Hans Walter"
+    ],
+    "verificationSources": [
+      "https://ars.electronica.art/center/en/metally-meadows/",
+      "https://ars.electronica.art/mediaservice/en/2026/06/01/time-out-14/",
+      "https://ars.electronica.art/negotiatinghumanity/en/recap2026/"
+    ],
+    "number": 268,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261216-daniel-hans-walter-metally-meadows-2026-second.jpg",
+        "imageNote": "TIME OUT .14 作品页面图，展示整块平台与金属丝，页面未单列摄影者。",
+        "credit": "Ars Electronica Center（图源）",
+        "imageSource": "https://ars.electronica.art/center/en/metally-meadows/",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "adam-kinner-christopher-willes-manual-2022",
+    "title": "MANUAL",
+    "artist": "Adam Kinner、Christopher Willes",
+    "year": "2022",
+    "medium": "场域特定一对一声音表演：耳机、MP3 播放器、场地录音、纸面指引和现场表演者",
+    "description": "每次只接待一位观众。表演者递出耳机、播放器和纸面指引，然后与观众一起穿过仍在运作的公共图书馆。播放的环境声与眼前的借阅、翻页、经过交错。耳机没有把参与者带离现实，而是让同一个常见公共空间出现另一套可以跟随的线索。",
+    "exhibition": "2022 年首演；YCAM 山口市立中央图书馆版本，2026 年 1 月 24 日至 2 月 8 日期间分日演出。",
+    "award": "",
+    "notes": "Hanna Sybille Müller 担任构作；山口场由当地公开招募的公民表演者带领，并使用山口采集的声音。",
+    "tags": [
+      "声音表演",
+      "公共空间",
+      "一对一交互",
+      "现场录音"
+    ],
+    "group": "装置",
+    "work": "https://www.christopherwilles.com/manual",
+    "exhibitionurl": "https://www.ycam.jp/en/events/2026/manual/",
+    "awardurl": "",
+    "image": "assets/daily-20261216-adam-kinner-christopher-willes-manual-2022.jpg",
+    "imageNote": "YCAM 页面现场记录：两位参与者在书架之间并坐读书。",
+    "credit": "Naoki Takehisa / YCAM",
+    "imageSource": "https://www.ycam.jp/en/events/2026/manual/",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "MANUAL",
+      "Adam Kinner、Christopher Willes",
+      "Adam Kinner、Christopher Willes"
+    ],
+    "verificationSources": [
+      "https://www.christopherwilles.com/manual",
+      "https://www.ycam.jp/en/events/2026/manual/"
+    ],
+    "number": 269,
+    "additionalImages": []
   }
 ]
