@@ -11924,5 +11924,85 @@
     ],
     "number": 269,
     "additionalImages": []
+  },
+  {
+    "id": "antoine-bertin-555-hz-2026",
+    "title": "555 Hz",
+    "artist": "Antoine Bertin",
+    "year": "2026",
+    "medium": "场域特定声光装置：节拍器、灯光、活树与卫星森林损失数据",
+    "description": "卡尔斯鲁厄宫殿花园的活树成为一组节拍器的支点。每个节拍器对应一个年份，以不同速度敲击并发光，把卫星记录的森林损失转成可听的时间尺度。标题指向另一种无法逐次辨认的假设：如果每棵被砍伐的树都同时被听见，密集的敲击就会并成持续的音调。",
+    "exhibition": "Media art is here，Schlossgartensee，德国卡尔斯鲁厄，2026 年 8 月 13 日至 9 月 13 日。",
+    "award": "",
+    "notes": "年度节奏按 2001 至 2025 年数据计算，不写为实时监测。",
+    "tags": [
+      "数据声音化",
+      "场域特定",
+      "节拍",
+      "公共空间"
+    ],
+    "group": "装置",
+    "work": "https://www.cityofmediaarts.de/en/werke/555-hz/",
+    "exhibitionurl": "https://www.cityofmediaarts.de/en/events/media-art-is-here-2026/",
+    "awardurl": "",
+    "image": "assets/daily-20261217-antoine-bertin-555-hz-2026.jpg",
+    "imageNote": "宫殿花园现场，画面包含树木、装置及参观者。",
+    "credit": "Felix Grünschloß / 卡尔斯鲁厄市文化局",
+    "imageSource": "https://www.cityofmediaarts.de/en/werke/555-hz/",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "555 Hz",
+      "Antoine Bertin",
+      "Antoine Bertin"
+    ],
+    "verificationSources": [
+      "https://www.cityofmediaarts.de/en/werke/555-hz/",
+      "https://www.cityofmediaarts.de/en/events/media-art-is-here-2026/"
+    ],
+    "number": 270,
+    "additionalImages": []
+  },
+  {
+    "id": "daniela-vargas-lehel-lajos-memoraque-2026",
+    "title": "Memoraque",
+    "artist": "Daniela Vargas、Lehel Lajos",
+    "year": "2026",
+    "medium": "动态声音装置：四柱床、织物床幔、承水碗及循环水系统",
+    "description": "床上没有人，织物床幔却在循环水的作用下不断拧紧、放松。水滴进床中央的碗里，再回到循环中；原本用来休息的床因此保持着缓慢运动，滴答和摩擦是装置工作本身发出的声音。",
+    "exhibition": "Media art is here，Yvonne Hohner Contemporary，德国卡尔斯鲁厄，2026 年 8 月 13 日至 9 月 19 日；Cali to Karlsruhe 交流项目支持。",
+    "award": "",
+    "notes": "仅记录主展厅水循环装置；同展小房间播放的 No Longer Not Yet（2025）是另一件作品。",
+    "tags": [
+      "水循环",
+      "动态装置",
+      "床",
+      "声音"
+    ],
+    "group": "装置",
+    "work": "https://www.cityofmediaarts.de/de/werke/memoraque-2026/",
+    "exhibitionurl": "https://www.yvonne-hohner-galerie.com/blog/memoraque",
+    "awardurl": "",
+    "image": "assets/daily-20261217-daniela-vargas-lehel-lajos-memoraque-2026.jpg",
+    "imageNote": "两位艺术家与展厅里的床体、床幔和承水碗。",
+    "credit": "Yvonne Hohner Contemporary（展览图源）",
+    "imageSource": "https://www.yvonne-hohner-galerie.com/blog/memoraque",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Memoraque",
+      "Daniela Vargas、Lehel Lajos",
+      "Daniela Vargas、Lehel Lajos"
+    ],
+    "verificationSources": [
+      "https://www.cityofmediaarts.de/de/werke/memoraque-2026/",
+      "https://www.yvonne-hohner-galerie.com/blog/memoraque"
+    ],
+    "number": 271,
+    "additionalImages": []
   }
 ]
