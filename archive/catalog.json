@@ -12004,5 +12004,108 @@
     ],
     "number": 271,
     "additionalImages": []
+  },
+  {
+    "id": "pierce-warnecke-clement-edouard-flux-2022",
+    "title": "Flux",
+    "artist": "Pierce Warnecke、Clément Édouard",
+    "year": "2022",
+    "medium": "动态声光装置：55 块悬挂石头、电机、灯光和四声道声音",
+    "description": "55 块石头悬成一条失去水的河床。电机让石头沿起伏的节奏运动，河流不在场，却在石头的疏密、光影和四声道声音中显出流速。作品取材于法国沙瑟扎克河一带，借由石头让原本极慢的水蚀过程变成一段可以看见、听见的运动。",
+    "exhibition": "Zero1 Festival，法国拉罗谢尔，2022；PRISMA，葡萄牙阿威罗，2023；《Mémoires de l’eau》，Musée de Vence，法国旺斯，2026 年 6 月 27 日至 11 月 1 日。",
+    "award": "",
+    "notes": "年份采用旺斯市正式作品图注及最早已核实的 2022 展出记录；艺术与技术协作：Guillaume Cousin。与库中 Kurt Hentschläger 的同名作品无关。",
+    "tags": [
+      "动态雕塑",
+      "悬挂",
+      "声音装置",
+      "水文"
+    ],
+    "group": "装置",
+    "work": "https://piercewarnecke.com/?page_id=705",
+    "exhibitionurl": "https://vence.fr/lexposition-dete-retrace-les-memoires-de-leau/",
+    "awardurl": "",
+    "image": "assets/daily-20261218-pierce-warnecke-clement-edouard-flux-2022.jpg",
+    "imageNote": "活动页装置全景，暗室中可见悬挂石线及地面影子。",
+    "credit": "PRISMA（展览图源）",
+    "imageSource": "https://2023.prisma.aveiro.pt/en/programacao/flux-pierce-warnecke-e-clement-edouard/",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Flux",
+      "Pierce Warnecke、Clément Édouard",
+      "Pierce Warnecke、Clément Édouard"
+    ],
+    "verificationSources": [
+      "https://piercewarnecke.com/?page_id=705",
+      "https://vence.fr/lexposition-dete-retrace-les-memoires-de-leau/",
+      "https://2023.prisma.aveiro.pt/en/programacao/flux-pierce-warnecke-e-clement-edouard/"
+    ],
+    "number": 272,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261218-pierce-warnecke-clement-edouard-flux-2022-second.jpg",
+        "imageNote": "艺术家档案所载现场近景，可以对照石头和参观者的尺度。",
+        "credit": "Joana Magalhães / PRISMA",
+        "imageSource": "https://piercewarnecke.com/?page_id=705",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "yulia-mashkova-grisha-mumrikov-fragile-homes-2026",
+    "title": "Fragile Homes. Migrating Landscapes",
+    "artist": "Yulia Mashkova、Grisha Mumrikov",
+    "year": "2026",
+    "medium": "混合媒体装置：再造纸雕塑、接近响应声光系统、建筑投影",
+    "description": "卡尔斯鲁厄居民在工作坊撕碎、浸泡和揉烂不再需要的文件。纸浆成了三具空心雕塑，观众靠近时亮起并发声。另一部分投映在宫殿立面上，把城市街道变成根系和网络。项目让原先用来证明身份的纸张，在公共空间里变成可以靠近和聆听的东西。",
+    "exhibition": "SCHLOSSLICHTSPIELE 与 Media art is here，德国卡尔斯鲁厄，2026 年 8 月 13 日至 9 月 13 日；投影位于宫殿立面，互动雕塑位于 Prinz-Max-Palais 花园；2026 dm-Award “connecting worlds”。",
+    "award": "",
+    "notes": "两张现场照片对应同一个项目的两种呈现；以主办方地点说明为准。",
+    "tags": [
+      "互动装置",
+      "公共空间",
+      "身份与迁移",
+      "建筑投影"
+    ],
+    "group": "装置",
+    "work": "https://grishamumrikov.com/fragilehomes",
+    "exhibitionurl": "https://www.cityofmediaarts.de/de/events/schlosslichtspiele-2026/",
+    "awardurl": "",
+    "image": "assets/daily-20261218-yulia-mashkova-grisha-mumrikov-fragile-homes-2026.jpg",
+    "imageNote": "园中互动雕塑，纸浆表面与内部亮光可见。",
+    "credit": "Grisha Mumrikov（艺术家档案图源）",
+    "imageSource": "https://grishamumrikov.com/fragilehomes",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Fragile Homes. Migrating Landscapes",
+      "Yulia Mashkova、Grisha Mumrikov",
+      "Yulia Mashkova、Grisha Mumrikov"
+    ],
+    "verificationSources": [
+      "https://grishamumrikov.com/fragilehomes",
+      "https://www.cityofmediaarts.de/de/events/schlosslichtspiele-2026/"
+    ],
+    "number": 273,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261218-yulia-mashkova-grisha-mumrikov-fragile-homes-2026-second.jpg",
+        "imageNote": "宫殿立面投影，广场观众与建筑一同入镜。",
+        "credit": "Grisha Mumrikov（艺术家档案图源）",
+        "imageSource": "https://grishamumrikov.com/fragilehomes",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
   }
 ]
