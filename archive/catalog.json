@@ -12107,5 +12107,109 @@
         "imageFit": "contain"
       }
     ]
+  },
+  {
+    "id": "chen-baoyang-airy-2024",
+    "title": "翩翩（Airy）",
+    "artist": "陈抱阳（Baoyang Chen）",
+    "year": "2024（页面标注；图为 2026 林茨版本）",
+    "medium": "多智能体装置：两台工业机械臂、薄纱与投影",
+    "description": "两台工业机械臂牵动薄纱，森林影像随着织物起伏。在林茨展出的版本里，两臂动作同步时，森林里的天空放晴；节奏错开时，雾和风暴出现。观众看不到控制逻辑，只能从薄纱的张力和天气变化判断两台机器是在配合，还是在相互牵制。",
+    "exhibition": "北京 798 艺术区研发与呈现；Ars Electronica Festival 2026，Ars Electronica Center，奥地利林茨。",
+    "award": "",
+    "notes": "作品年份依据 Bounded Space；资料以 2026 林茨装置版为主。另有与陶身体剧场合作的现场表演，不和日常装置呈现混为一谈。",
+    "tags": [
+      "动态装置",
+      "工业机械臂",
+      "织物",
+      "投影"
+    ],
+    "group": "装置",
+    "work": "https://www.boundedspace.cn/works/754?lang=en",
+    "exhibitionurl": "https://ars.electronica.art/negotiatinghumanity/en/view/airy-39c38ddb450c8107b135f97abec9b273/",
+    "awardurl": "",
+    "image": "assets/daily-20261219-chen-baoyang-airy-2024.jpg",
+    "imageNote": "2026 年 9 月 12 日林茨现场，薄纱与观众所在空间。",
+    "credit": "Magdalena Sick-Leitner / Ars Electronica",
+    "imageSource": "https://www.flickr.com/photos/arselectronicacenter/55523809076",
+    "rights": "CC BY-NC-ND 4.0；原图未裁剪，仅作呈现所需的尺寸与编码调整。https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "翩翩（Airy）",
+      "陈抱阳（Baoyang Chen）",
+      "陈抱阳（Baoyang Chen）"
+    ],
+    "verificationSources": [
+      "https://www.boundedspace.cn/works/754?lang=en",
+      "https://ars.electronica.art/negotiatinghumanity/en/view/airy-39c38ddb450c8107b135f97abec9b273/",
+      "https://www.flickr.com/photos/arselectronicacenter/55523809076",
+      "https://www.flickr.com/photos/arselectronicacenter/55523962484"
+    ],
+    "number": 274,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261219-chen-baoyang-airy-2024-second.jpg",
+        "imageNote": "同日另一视角，可见机械臂、薄纱与地面投影。",
+        "credit": "Magdalena Sick-Leitner / Ars Electronica",
+        "imageSource": "https://www.flickr.com/photos/arselectronicacenter/55523962484",
+        "rights": "CC BY-NC-ND 4.0；原图未裁剪，仅作呈现所需的尺寸与编码调整。https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "carlo-hatke-wangqing-li-turbid-encounters-2026",
+    "title": "Turbid Encounters",
+    "artist": "Carlo Hatke、Wangqing Li",
+    "year": "2026",
+    "medium": "可穿戴互动装置：面罩、距离与运动感应、面部振动反馈",
+    "description": "戴上面罩后，视觉不再是主要的定位线索。周围的人或物靠近、移动时，佩戴者从脸部的振动感知变化。作品从浑浊水域的感官经验出发，不复原水下画面，而是让展厅里平时看不见的距离和动作变成身体可以读出的信号。",
+    "exhibition": "《Amphibious Humanity》，Ars Electronica Festival 2026 校园展，奥地利林茨艺术大学，2026 年 9 月 9 至 13 日。",
+    "award": "",
+    "notes": "两图均为作者的实物开发记录，分别是不同轮次的原型；不标为林茨展厅现场照，也不据此推定实际展出结构。",
+    "tags": [
+      "身体感知",
+      "面罩",
+      "触觉反馈",
+      "可穿戴"
+    ],
+    "group": "装置",
+    "work": "https://ars.electronica.art/negotiatinghumanity/en/view/turbid-encounters-37b38ddb450c815e9577e7891871bd60/",
+    "exhibitionurl": "https://interactiondesign.zhdk.ch/en/news/amphibious-humanity-iad-at-ars-electronica-09-13-september-2026/",
+    "awardurl": "",
+    "image": "assets/daily-20261219-carlo-hatke-wangqing-li-turbid-encounters-2026.jpg",
+    "imageNote": "早期实物原型，显示面罩与外露线路。",
+    "credit": "Carlo Hatke、Wangqing Li",
+    "imageSource": "https://ars.electronica.art/negotiatinghumanity/en/view/turbid-encounters-37b38ddb450c815e9577e7891871bd60/",
+    "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Turbid Encounters",
+      "Carlo Hatke、Wangqing Li",
+      "Carlo Hatke、Wangqing Li"
+    ],
+    "verificationSources": [
+      "https://ars.electronica.art/negotiatinghumanity/en/view/turbid-encounters-37b38ddb450c815e9577e7891871bd60/",
+      "https://interactiondesign.zhdk.ch/en/news/amphibious-humanity-iad-at-ars-electronica-09-13-september-2026/"
+    ],
+    "number": 275,
+    "additionalImages": [
+      {
+        "image": "assets/daily-20261219-carlo-hatke-wangqing-li-turbid-encounters-2026-second.jpg",
+        "imageNote": "另一轮实物原型的佩戴演示。",
+        "credit": "Carlo Hatke、Wangqing Li",
+        "imageSource": "https://ars.electronica.art/negotiatinghumanity/en/view/turbid-encounters-37b38ddb450c815e9577e7891871bd60/",
+        "rights": "图像版权归艺术家、摄影者及其他原始权利人。保留出处和署名，不代表开放授权。",
+        "imagePosition": "50% 50%",
+        "imageZoom": 1,
+        "imageFit": "contain"
+      }
+    ]
   }
 ]
