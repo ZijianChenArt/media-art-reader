@@ -12211,5 +12211,45 @@
         "imageFit": "contain"
       }
     ]
+  },
+  {
+    "id": "dennis-siering-antifascist-bird-communication-system-v01-1-2025",
+    "title": "Antifascist Bird Communication System V01.1",
+    "artist": "Dennis Siering",
+    "year": "2025",
+    "medium": "场域特定声音装置：太阳能供电、树上扬声装置、合成鸟鸣",
+    "description": "树上的太阳能声响装置，在卡尔斯鲁厄宫苑按时播放合成鸟鸣。声音取材于反法西斯抗议歌曲的旋律，进入公园后却可能先被听成环境的一部分。当地鸣禽能否学会这些旋律，是作品提出的问题，并非已证实的结果。",
+    "exhibition": "Media art is here，卡尔斯鲁厄宫苑，德国，2025 年 8 月 14 日至 9 月 14 日。",
+    "award": "",
+    "notes": "《Radical Climate Action Bird》计划的 V01.1 版本。林茨 Ars Electronica Festival 2026 展出的是 V02.3；此档案条目和图片只对应卡尔斯鲁厄版本。声音设计：Aleksei Maier；音乐与生物声学实地研究：Andre Siering；AI 研究：Bastian Kämmer。",
+    "tags": [
+      "场域特定",
+      "声音装置",
+      "人工鸟鸣",
+      "公共空间"
+    ],
+    "group": "装置",
+    "work": "https://www.cityofmediaarts.de/en/werke/radical-climate-action-bird-2025/",
+    "exhibitionurl": "https://www.cityofmediaarts.de/en/werke/radical-climate-action-bird-2025/",
+    "awardurl": "",
+    "image": "assets/daily-20261220-dennis-siering-antifascist-bird-communication-system-v01-1-2025.jpg",
+    "imageNote": "卡尔斯鲁厄宫苑 2025 年 V01.1 展览实拍。",
+    "credit": "Felix Grünschloß",
+    "imageSource": "https://ars.electronica.art/negotiatinghumanity/en/view/radical-climate-action-bird-38938ddb450c81449c72ced8f34d5e9a/",
+    "rights": "图像版权归摄影师及相应权利人；有署名和出处，不代表开放授权。",
+    "imagePosition": "50% 50%",
+    "imageZoom": 1,
+    "imageFit": "contain",
+    "searchAliases": [
+      "Radical Climate Action Bird",
+      "Antifascist Bird Communication System V01.1",
+      "Dennis Siering"
+    ],
+    "verificationSources": [
+      "https://www.cityofmediaarts.de/en/werke/radical-climate-action-bird-2025/",
+      "https://ars.electronica.art/negotiatinghumanity/en/view/radical-climate-action-bird-38938ddb450c81449c72ced8f34d5e9a/"
+    ],
+    "number": 276,
+    "additionalImages": []
   }
 ]
